@@ -6,6 +6,8 @@
 - https://github.com/stormabq/nushell
 - https://github.com/stormnode/nushell
 - https://github.com/stormtracks/nushell
+- https://github.com/stormalone/nushell
+- https://github.com/stormopen/nushell
 
 ---
 
@@ -14,3 +16,5 @@
 - https://github.com/stormabq/nushell/tree/winnow_parser
 - https://github.com/stormnode/nushell/tree/winnow_parser
 - https://github.com/stormtracks/nushell/tree/winnow_parser
+- https://github.com/stormalone/nushell/tree/winnow_parser
+- https://github.com/stormopen/nushell/tree/winnow_parser
