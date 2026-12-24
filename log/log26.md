@@ -7,13 +7,13 @@ I am adding this note here so that I can follow the individual PRs
 
 Thanks to @fdncred for making up this list...
 
-#19710 (fix/completion-adjacent-bugs)
-#19711 (refactor/completion-groundwork)
-#19712 (feat/command-facts)
-#19713 (docs/examples)
-#19714 (feat/completion-language)
-#19715 (feat/completion-engine)
-#19716 (docs/completion-language)
+- #19710 (fix/completion-adjacent-bugs)
+- #19711 (refactor/completion-groundwork)
+- #19712 (feat/command-facts)
+- #19713 (docs/examples)
+- #19714 (feat/completion-language)
+- #19715 (feat/completion-engine)
+- #19716 (docs/completion-language)
 
 If there are any other relevant PRs please add them as well so we have them documented...
 
